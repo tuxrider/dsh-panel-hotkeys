@@ -1,0 +1,3 @@
+- insert:
+    - id: panel-hotkeys
+      name: '@local/dsh-panel-hotkeys'

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Panel hotkeys",
+    "description": "Adds rebindable keyboard commands that switch the central panels: Ctrl+Alt+1 opens the Conversation panel, Ctrl+Alt+2 the Plugins panel, Ctrl+Alt+3 the Schedules panel. The commands appear in Settings > Keyboard shortcuts, where you can assign different keys. The sidebar toggle is already built into the harness (Ctrl+B on desktop, Ctrl+Alt+B in the browser), so this plugin does not bind it. Pressing a chord for a panel that is not openable in this profile does nothing, and the view switches without moving keyboard focus."
+  }
+}
