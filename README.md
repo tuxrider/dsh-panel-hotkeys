@@ -24,15 +24,12 @@ Commands are registered through the native DSH shortcut system, so they appear i
 
 Requires DSH ≥ 0.3.0-rc.1 (client plugin).
 
-1. Clone or download this directory.
-2. In DSH open **Plugins → Add plugin** and point it to this folder, or run:
-   ```
-   dsh plugin install <path-to-this-directory>
-   ```
-   (via the plugin manager UI/API — local directory install).
-3. Reload the harness page (F5).
+1. In DSH open **Plugins → Add plugin** and install either:
+   - the published package: `@tuxrider/dsh-panel-hotkeys`, or
+   - a local checkout: point it to this folder (`git clone https://github.com/tuxrider/dsh-panel-hotkeys.git`).
+2. Reload the harness page (F5).
 
-Нужен DSH ≥ 0.3.0-rc.1. Установите локальный каталог через **Плагины → Добавить плагин**, затем перезагрузите страницу (F5).
+Нужен DSH ≥ 0.3.0-rc.1. В **Плагины → Добавить плагин** установите пакет `@tuxrider/dsh-panel-hotkeys` (или локальную папку после `git clone`), затем перезагрузите страницу (F5).
 
 ## Notes / Ограничения
 

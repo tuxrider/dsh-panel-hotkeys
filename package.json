@@ -1,8 +1,12 @@
 {
-  "name": "@local/dsh-panel-hotkeys",
+  "name": "@tuxrider/dsh-panel-hotkeys",
   "version": "1.0.0",
-  "private": true,
   "type": "module",
+  "publishConfig": { "access": "public" },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tuxrider/dsh-panel-hotkeys.git"
+  },
   "exports": {
     ".": "./index.js",
     "./client": "./client.js",

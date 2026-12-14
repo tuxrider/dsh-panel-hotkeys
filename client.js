@@ -1,5 +1,5 @@
 window.__ModuleLoader__.load({
-  id: '@local/dsh-panel-hotkeys',
+  id: '@tuxrider/dsh-panel-hotkeys',
   factory() {
     // Commands register through the harness-native shortcut registry
     // (@deepseek-ai/dsh-client-shortcuts): they appear in Settings >
